@@ -1621,6 +1621,50 @@ export const siteData = {
         care: "Dry clean only",
         price: "₹3,000"
       },
+      {
+        id: "p135",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic135.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p136",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic136.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p137",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic137.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p138",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic138.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
     {
       id: "p99",
       name: "Silk Kethe Hand print Sari",
@@ -1768,6 +1812,10 @@ export const siteData = {
     { type: "image", src: "/images/pic132.jpg", category: "Bishnupuri Silk Saris", name: "One colour Pure Bishnupuri Silk | ₹3500" },
     { type: "image", src: "/images/pic133.jpg", category: "Single Thread pure Murshidabad Silk saris", name: "Single Ply Pure Murshidabad Silk with Buttick print | ₹3000" },
     { type: "image", src: "/images/pic134.jpg", category: "Single Thread pure Murshidabad Silk saris", name: "Single Ply Pure Murshidabad Silk saree with Buttick print | ₹3000" },
+    { type: "image", src: "/images/pic135.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic136.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic137.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic138.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     ...(SHOW_PRODUCT_VIDEOS ? productVideos : [])
   ],
   heroSlides: [
