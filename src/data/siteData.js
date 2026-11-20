@@ -1665,6 +1665,28 @@ export const siteData = {
         care: "Dry clean only",
         price: "₹4,000"
       },
+      {
+        id: "p139",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic139.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p140",
+        name: "Double thread Pure Murshidabad silk saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic140.jpeg",
+        description: "Double thread Pure Murshidabad silk saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
     {
       id: "p99",
       name: "Silk Kethe Hand print Sari",
@@ -1816,6 +1838,8 @@ export const siteData = {
     { type: "image", src: "/images/pic136.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     { type: "image", src: "/images/pic137.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     { type: "image", src: "/images/pic138.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic139.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic140.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     ...(SHOW_PRODUCT_VIDEOS ? productVideos : [])
   ],
   heroSlides: [
