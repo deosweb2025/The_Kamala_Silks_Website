@@ -1687,6 +1687,72 @@ export const siteData = {
         care: "Dry clean only",
         price: "₹4,000"
       },
+      {
+        id: "p141",
+        name: "Pure Matka Silk saree with blouse piece",
+        category: "Matka Saris",
+        image: "/images/pic141.jpeg",
+        description: "Pure Matka Silk saree with blouse piece",
+        fabric: "Pure Matka",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹3,400"
+      },
+      {
+        id: "p142",
+        name: "Pure Matka Silk saree with blouse piece",
+        category: "Matka Saris",
+        image: "/images/pic142.jpeg",
+        description: "Pure Matka Silk saree with blouse piece",
+        fabric: "Pure Matka",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹3,400"
+      },
+      {
+        id: "p143",
+        name: "Pure Matka Silk saree (without blouse piece)",
+        category: "Matka Saris",
+        image: "/images/pic143.jpg",
+        description: "Pure Matka Silk saree (without blouse piece)",
+        fabric: "Pure Matka",
+        dimensions: "5.5 meters",
+        care: "Dry clean only",
+        price: "₹3,200"
+      },
+      {
+        id: "p144",
+        name: "Pure Matka Silk saree with blouse piece",
+        category: "Matka Saris",
+        image: "/images/pic144.jpg",
+        description: "Pure Matka Silk saree with blouse piece",
+        fabric: "Pure Matka",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹3,400"
+      },
+      {
+        id: "p145",
+        name: "Pure Matka Silk saree (without blouse piece)",
+        category: "Matka Saris",
+        image: "/images/pic145.jpg",
+        description: "Pure Matka Silk saree (without blouse piece)",
+        fabric: "Pure Matka",
+        dimensions: "5.5 meters",
+        care: "Dry clean only",
+        price: "₹3,200"
+      },
+      {
+        id: "p146",
+        name: "Pure Matka Silk saree with blouse piece",
+        category: "Matka Saris",
+        image: "/images/pic146.jpg",
+        description: "Pure Matka Silk saree with blouse piece",
+        fabric: "Pure Matka",
+        dimensions: "6.30 meters",
+        care: "Dry clean only",
+        price: "₹3,400"
+      },
     {
       id: "p99",
       name: "Silk Kethe Hand print Sari",
@@ -1840,6 +1906,12 @@ export const siteData = {
     { type: "image", src: "/images/pic138.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     { type: "image", src: "/images/pic139.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
     { type: "image", src: "/images/pic140.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad silk saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic141.jpeg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
+    { type: "image", src: "/images/pic142.jpeg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
+    { type: "image", src: "/images/pic143.jpg", category: "Matka Saris", name: "Pure Matka Silk saree (without blouse piece) | ₹3200" },
+    { type: "image", src: "/images/pic144.jpg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
+    { type: "image", src: "/images/pic145.jpg", category: "Matka Saris", name: "Pure Matka Silk saree (without blouse piece) | ₹3200" },
+    { type: "image", src: "/images/pic146.jpg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
     ...(SHOW_PRODUCT_VIDEOS ? productVideos : [])
   ],
   heroSlides: [
