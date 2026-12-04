@@ -1753,6 +1753,50 @@ export const siteData = {
         care: "Dry clean only",
         price: "₹3,400"
       },
+      {
+        id: "p147",
+        name: "Double thread Pure Murshidabad Silk Saree with blouse piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic147.jpg",
+        description: "Double thread Pure Murshidabad Silk Saree with blouse piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.50 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p148",
+        name: "Single thread Pure Murshidabad Silk Saree (without blouse piece)",
+        category: "Single ply pure Murshidabad Silk saris",
+        image: "/images/pic148.jpg",
+        description: "Single thread Pure Murshidabad Silk Saree (without blouse piece)",
+        fabric: "Murshidabad Silk",
+        dimensions: "5.50 meters",
+        care: "Dry clean only",
+        price: "₹3,000"
+      },
+      {
+        id: "p149",
+        name: "Pure Jori Bangalore Silk with Blouse Piece",
+        category: "Bangalore Silk Saris",
+        image: "/images/pic149.jpg",
+        description: "Pure Jori Bangalore Silk with Blouse Piece",
+        fabric: "Bangalore Silk",
+        dimensions: "6.50 meters",
+        care: "Dry clean only",
+        price: "₹4,200"
+      },
+      {
+        id: "p150",
+        name: "Pure Jori Bangalore Silk with Blouse Piece",
+        category: "Bangalore Silk Saris",
+        image: "/images/pic150.jpg",
+        description: "Pure Jori Bangalore Silk with Blouse Piece",
+        fabric: "Bangalore Silk",
+        dimensions: "6.50 meters",
+        care: "Dry clean only",
+        price: "₹4,200"
+      },
     {
       id: "p99",
       name: "Silk Kethe Hand print Sari",
@@ -1912,6 +1956,10 @@ export const siteData = {
     { type: "image", src: "/images/pic144.jpg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
     { type: "image", src: "/images/pic145.jpg", category: "Matka Saris", name: "Pure Matka Silk saree (without blouse piece) | ₹3200" },
     { type: "image", src: "/images/pic146.jpg", category: "Matka Saris", name: "Pure Matka Silk saree with blouse piece | ₹3400" },
+    { type: "image", src: "/images/pic147.jpg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad Silk Saree with blouse piece | ₹4000" },
+    { type: "image", src: "/images/pic148.jpg", category: "Single ply pure Murshidabad Silk saris", name: "Single thread Pure Murshidabad Silk Saree (without blouse piece) | ₹3000" },
+    { type: "image", src: "/images/pic149.jpg", category: "Bangalore Silk Saris", name: "Pure Jori Bangalore Silk with Blouse Piece | ₹4200" },
+    { type: "image", src: "/images/pic150.jpg", category: "Bangalore Silk Saris", name: "Pure Jori Bangalore Silk with Blouse Piece | ₹4200" },
     ...(SHOW_PRODUCT_VIDEOS ? productVideos : [])
   ],
   heroSlides: [
@@ -1965,5 +2013,6 @@ export const sareeCategories = [
   "Matka Saris",
   "Katha Stitch Saris",
   "Gents Cotton/Silk Shirts",
-  "Bandhani Print Double Ply Silk Saree"
+  "Bandhani Print Double Ply Silk Saree",
+  "Bangalore Silk Saris"
 ];
