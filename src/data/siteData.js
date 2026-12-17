@@ -1841,6 +1841,28 @@ export const siteData = {
         care: "Dry clean only",
         price: "₹3,200"
       },
+      {
+        id: "p155",
+        name: "Double Thread Pure Murshidabad Silk Saree with Blouse Piece",
+        category: "Double ply pure Murshidabad Silk saris",
+        image: "/images/pic155.jpg",
+        description: "Double Thread Pure Murshidabad Silk Saree with Blouse Piece",
+        fabric: "Murshidabad Silk",
+        dimensions: "6.50 meters",
+        care: "Dry clean only",
+        price: "₹4,000"
+      },
+      {
+        id: "p156",
+        name: "Single Thread Pure Murshidabad Silk Saree (without blouse piece)",
+        category: "Single ply pure Murshidabad Silk saris",
+        image: "/images/pic156.jpg",
+        description: "Single Thread Pure Murshidabad Silk Saree (without blouse piece)",
+        fabric: "Murshidabad Silk",
+        dimensions: "5.50 meters",
+        care: "Dry clean only",
+        price: "₹3,000"
+      },
     {
       id: "p99",
       name: "Silk Kethe Hand print Sari",
@@ -2008,6 +2030,8 @@ export const siteData = {
     { type: "image", src: "/images/pic152.jpeg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad Silk Saree with Blouse piece | ₹4000" },
     { type: "image", src: "/images/pic153.jpg", category: "Double ply pure Murshidabad Silk saris", name: "Double thread Pure Murshidabad Silk Saree with Blouse piece | ₹4000" },
     { type: "image", src: "/images/pic154.jpg", category: "Matka Saris", name: "Pure Silk Matka Saree (without blouse piece) | ₹3200" },
+    { type: "image", src: "/images/pic155.jpg", category: "Double ply pure Murshidabad Silk saris", name: "Double Thread Pure Murshidabad Silk Saree with Blouse Piece | ₹4000" },
+    { type: "image", src: "/images/pic156.jpg", category: "Single ply pure Murshidabad Silk saris", name: "Single Thread Pure Murshidabad Silk Saree (without blouse piece) | ₹3000" },
     ...(SHOW_PRODUCT_VIDEOS ? productVideos : [])
   ],
   heroSlides: [
